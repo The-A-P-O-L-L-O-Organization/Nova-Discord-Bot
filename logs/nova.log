@@ -1,0 +1,76 @@
+2025-09-27 10:26:23,338 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-27 10:26:23,365 [INFO] logging in using static token
+2025-09-27 10:26:24,836 [INFO] Shard ID None has connected to Gateway (Session ID: 68c65af465cf01f2899a4ab090c40538).
+2025-09-27 10:26:26,849 [INFO] Nova#9621 has connected to Discord!
+2025-09-27 12:01:25,768 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-27 12:01:25,770 [INFO] logging in using static token
+2025-09-27 12:01:26,722 [INFO] Shard ID None has connected to Gateway (Session ID: 3df3c23b33bf661051b4da45c3841afc).
+2025-09-27 12:01:28,746 [INFO] Nova#9621 has connected to Discord!
+2025-09-27 12:04:12,538 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-27 12:04:12,558 [INFO] logging in using static token
+2025-09-27 12:04:13,366 [INFO] Shard ID None has connected to Gateway (Session ID: 37f1dbb8407765d81119b34262131509).
+2025-09-27 12:04:15,391 [INFO] Nova#9621 has connected to Discord!
+2025-09-27 12:08:33,664 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-27 12:08:33,666 [INFO] logging in using static token
+2025-09-27 12:08:34,815 [INFO] Shard ID None has connected to Gateway (Session ID: 7de20e840c6556db694e662a2cce20db).
+2025-09-27 12:08:36,837 [INFO] Nova#9621 has connected to Discord!
+2025-09-27 12:11:13,194 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-27 12:11:13,195 [INFO] logging in using static token
+2025-09-27 12:11:14,128 [INFO] Shard ID None has connected to Gateway (Session ID: d55db234f84ad1f9df45723e74feff38).
+2025-09-27 12:11:16,135 [INFO] Nova#9621 has connected to Discord!
+2025-09-27 12:14:58,541 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-27 12:14:58,543 [INFO] logging in using static token
+2025-09-27 12:14:59,461 [INFO] Shard ID None has connected to Gateway (Session ID: 072e4276c91af8232ba9eac10f30dcc6).
+2025-09-27 12:15:01,468 [INFO] Nova#9621 has connected to Discord!
+2025-09-27 12:23:29,045 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-27 12:23:29,047 [INFO] logging in using static token
+2025-09-27 12:23:29,921 [INFO] Shard ID None has connected to Gateway (Session ID: d74deef60f9b241daeb6b935be510668).
+2025-09-27 12:23:31,937 [INFO] Nova#9621 has connected to Discord!
+2025-09-27 12:48:41,425 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-27 12:48:41,666 [INFO] logging in using static token
+2025-09-27 12:48:42,861 [INFO] Shard ID None has connected to Gateway (Session ID: decf7cff9c2ca3ea88b60d19c93fa0e2).
+2025-09-27 12:48:44,869 [INFO] Nova#9621 has connected to Discord!
+2025-09-27 12:50:21,734 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-27 12:50:21,735 [INFO] logging in using static token
+2025-09-27 12:50:22,607 [INFO] Shard ID None has connected to Gateway (Session ID: be6194c509fdcf8dfef9ffab649b80ce).
+2025-09-27 12:50:24,620 [INFO] Nova#9621 has connected to Discord!
+2025-09-27 13:13:34,060 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-27 13:13:34,062 [INFO] logging in using static token
+2025-09-27 13:13:35,168 [INFO] Shard ID None has connected to Gateway (Session ID: d2522130228201fea3dedbc5545e5a57).
+2025-09-27 13:13:37,170 [INFO] Nova#9621 has connected to Discord!
+2025-09-27 13:28:05,433 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-27 13:28:05,435 [INFO] logging in using static token
+2025-09-27 13:28:06,247 [INFO] Shard ID None has connected to Gateway (Session ID: 899e9a687eb212e5f14f688bae9c8562).
+2025-09-27 13:28:08,251 [INFO] Nova#9621 has connected to Discord!
+2025-09-27 13:32:48,922 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-27 13:32:49,025 [INFO] logging in using static token
+2025-09-27 13:32:50,656 [INFO] Shard ID None has connected to Gateway (Session ID: 3e66c7b1556a3d941b682cd3347c7633).
+2025-09-27 13:32:52,734 [INFO] Nova#9621 has connected to Discord!
+2025-09-27 13:34:34,407 [INFO] Embed sent to general by gamemaster_53372 | Title: Daily Na'vi Word
+2025-09-28 06:09:14,003 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-09-28 06:09:14,022 [INFO] logging in using static token
+2025-09-28 06:09:14,902 [INFO] Shard ID None has connected to Gateway (Session ID: 69c4d4d140fed266b933e438e6229255).
+2025-09-28 06:09:16,927 [INFO] Nova#9621 has connected to Discord!
+2025-09-28 06:09:37,493 [INFO] Posted daily Na'vi word: txepram - volcano
+2025-09-28 06:09:37,494 [ERROR] Ignoring exception in command 'trigger_navi'
+Traceback (most recent call last):
+  File "C:\Users\windowsmaster\AppData\Roaming\Python\Python313\site-packages\discord\app_commands\commands.py", line 859, in _do_call
+    return await self._callback(interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\windowsmaster\nova_bot\src\nova_bot.py", line 155, in trigger_navi
+    await interaction.response.send_message("\u2705 Daily Na'vi word posted manually.", ephemeral=True)
+  File "C:\Users\windowsmaster\AppData\Roaming\Python\Python313\site-packages\discord\interactions.py", line 1026, in send_message
+    raise InteractionResponded(self._parent)
+discord.errors.InteractionResponded: This interaction has already been responded to before
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\windowsmaster\AppData\Roaming\Python\Python313\site-packages\discord\app_commands\tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "C:\Users\windowsmaster\AppData\Roaming\Python\Python313\site-packages\discord\app_commands\commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windowsmaster\AppData\Roaming\Python\Python313\site-packages\discord\app_commands\commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'trigger_navi' raised an exception: InteractionResponded: This interaction has already been responded to before
